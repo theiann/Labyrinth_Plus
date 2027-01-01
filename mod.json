@@ -1,14 +1,14 @@
 {
-	"geode": "5.0.1",
+	"geode": "6.2.1",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
 	"id": "tricipital.labyrinth_plus",
 	"name": "Labyrinth+",
-	"version": "v1.1.4",
+	"version": "v1.1.5",
 	"developer": "tricipital",
 	"description": "Quality of life mod for the level Labyrinth.",
 	"repository": "https://github.com/theiann/Labyrinth_Plus",

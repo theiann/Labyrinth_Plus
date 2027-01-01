@@ -354,7 +354,7 @@ class $modify(MyPlayerLayer, PlayLayer) {
 
 			//Shoplifter Perk
 			pl->m_effectManager->updateCountForItem(8990, Mod::get()->getSavedValue("stealperk", 0));
-			pl->updateCounters(8990, Mod::get()->getSavedValue("lavaperk", 0));
+			pl->updateCounters(8990, Mod::get()->getSavedValue("stealperk", 0));
 
 			//Speedballing Perk
 			pl->m_effectManager->updateCountForItem(8989, Mod::get()->getSavedValue("speedperk", 0));
@@ -487,7 +487,7 @@ class $modify(MyPlayerLayer, PlayLayer) {
 
 class $modify(RandTriggerGameObject)
 {
-	virtual void triggerObject(GJBaseGameLayer * a, int b, gd::vector<int> const* c) {
+	virtual void triggerObject(GJBaseGameLayer * a, int b, std::vector<int> const* c) {
 		PlayLayer* pl = PlayLayer::get();
 		if ((pl != nullptr) && (checkIfLabyrinth(pl) == 1) && (pl->m_effectManager->countForItem(2009) == 1)) {
 			uint64_t seed = pl->m_effectManager->countForItem(2011);
